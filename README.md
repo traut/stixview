@@ -111,7 +111,7 @@ Graph is an object with properties:
 * `loadData(data)` — load STIX2 bundle from `data` JSON object and render on a graph.
 * `loadDataFromFile(file)` — load STIX2 bundle from `file` file object and render on a graph.
 * `loadDataFromUrl(url)` — load STIX2 bundle from remote URL and render on a graph.
-* `loadDataFromParamUrl(paramName)` — load STIX2 bundle from remote URL, configured in HTTP GET paramter with name in `paramName` and render on a graph.
+* `loadDataFromParamUrl(paramName)` — load STIX2 bundle from remote URL, configured in HTTP GET parameter with name in `paramName` and render on a graph.
 
 ## Build
 
